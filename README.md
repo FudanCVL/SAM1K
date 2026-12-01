@@ -15,7 +15,7 @@ Kaining Ying, Henghui Ding<sup>✉</sup><br>
 
 - [x] Paper ([SAM1K.pdf](SAM1K.pdf))
 - [x] SAM1K-2.1 and SAM1K-3 inference and evaluation code (Apache-2.0)
-- [ ] MOSE1K dataset on [Hugging Face](https://huggingface.co/datasets/FudanCVL/MOSE1K) (CC BY-NC-SA 4.0)
+- [x] MOSE1K dataset on [Hugging Face](https://huggingface.co/datasets/FudanCVL/MOSE1K) (CC BY-NC-SA 4.0)
 - [x] MOSE1K rendering code ([tools/mose1k](tools/mose1k))
 
 SAM1K is training-free and has no weights of its own: it runs the released SAM 2.1 and SAM 3 checkpoints.
