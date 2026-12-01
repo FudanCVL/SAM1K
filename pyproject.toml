@@ -1,0 +1,17 @@
+[project]
+name = "sam1k"
+version = "0.1.0"
+description = "Tracking over a Thousand Objects with Frozen SAM"
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.5",
+    "numpy",
+    "pillow",
+    "scipy",
+    "opencv-python-headless",
+]
+
+[tool.setuptools]
+packages = ["sam1k"]
